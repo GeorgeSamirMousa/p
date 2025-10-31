@@ -1,0 +1,102 @@
+@media screen and (max-width: 390.4px) {
+  .section1 {
+    width: 300px;
+  }
+  .text1 {
+    font-size: 20px;
+  }
+  .links{visibility: hidden;}
+
+  .section2 .conteinar {
+    flex-direction: column;
+  }
+  .TRENDING {
+    width: 100px;
+    font-size: 10.5px;
+  }
+  .text2 {
+    width: 100%;
+    font-size: 45px;
+    line-height: 50px;
+  }
+  .text3 {
+    width: 300px;
+    font-size: 17.5px;
+  }
+  .bigshapes .shape1 {
+    width: 96px;
+    height: 94px;
+  }
+  .buttom2 {
+    width: 140px;
+    font-size: medium;
+    float: left;
+  }
+  .buttom3 {
+    width: 140px;
+    font-size: medium;
+    float: right;
+  }
+.img1 img{ width: 20rem;
+    height: 20rem;
+    transform: rotate(0deg);
+    margin-bottom: 20px;
+}
+.FEATURED{top: 45rem; right: 1rem; } 
+  .section3 .contianer {
+    flex-direction: column;
+    margin-left: 20px;
+  }
+  .leftbox{margin-right: 0;}
+.rightbox { margin-left: 0; }
+  .section4 .conteinar {
+  margin-left: 10px;
+  }
+  .section5 .conteinar {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .FRESHCONTENT{visibility: collapse; width: 0; height: 0; padding: 0%;}
+.headtext { font-size: xx-large; width: 200px;}
+.line {width: 300px; height: 400px; flex-direction: column;}
+.img2 img { width: 120px; height: 96px;}
+  .tables {
+    flex-direction: column;
+  }
+  .load{ margin-bottom: 10px; width: 250px; margin-left: 20px;}
+  .firstborder{margin-left: 0; width: 280px; }
+  .secondborder{width:280px; font-size: medium; margin-left: 0
+    
+    ; } 
+  .table1{width: 280px; height: 390px;}
+  .table1 img {width:96px ; height: 96px;}
+  .table1 h4 {font-size: 20px;}
+.table1 .smallp { margin-bottom:5px ; margin-top: 5px; font-size: medium;}
+  .table2{width: 280px; height: 390px; margin: 20px 0;}
+  .table2 img {width:96px ; height: 96px;}
+  .table2 h4 {font-size: 20px;}
+.table2 .smallp { margin-bottom:5px ; margin-top: 5px; font-size: medium;}
+  .table3{width: 280px; height: 390px;}
+  .table3 img {width:96px ; height: 96px;}
+  .table3 h4 {font-size: 20px;}
+.table3 .smallp { margin-bottom:5px ; margin-top: 5px; font-size: medium;}
+.allcontent1 {flex-direction: column;}
+.section5 .conteinar .leftcontent1{width: 100% ;}
+.leftcontent1 .firstline {font-size: medium;}
+.leftcontent1 .secondline {font-size: medium;}
+
+.rightcontent1{width: 70%; ; margin-left: 0;}
+.Box1 {width: 90%;}
+.Box2{width: 90%;}
+.Box3{width: 90%;}
+.section6 .conteinar{ margin: auto 2%;}
+.lasrcontent { flex-direction: column; }
+.nib {width: 100%;}
+.row1{width: 100%;} 
+.row2{width: 100%;}
+.row3{width: 100%;}
+.lastcontent1{
+flex-direction: column;  }
+.lastcontent1 {font-size: medium;} 
+
+}
